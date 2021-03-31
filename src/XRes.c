@@ -261,6 +261,7 @@ static Bool ReadClientValues(
     return True;
 }
 
+/* Returns an array of uint32_t values, not an array of long */
 Status XResQueryClientIds (
    Display            *dpy,
    long                num_specs,

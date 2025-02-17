@@ -7,6 +7,6 @@ Name: XRes
 Description: X Resource Information Extension Library
 Version: @VERSION@
 Requires: xproto
-Requires.private: x11 xext
+Requires.private: x11 >= 1.6, xext
 Cflags: -I${includedir}
 Libs: -L${libdir} -lXRes

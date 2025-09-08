@@ -32,7 +32,7 @@
 project(
   'libXRes',
   'c',
-  version: '1.2.2',
+  version: '1.2.3',
   license: 'X11',
   license_files: 'COPYING',
   meson_version: '>= 1.3.0',
